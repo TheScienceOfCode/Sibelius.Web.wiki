@@ -26,7 +26,7 @@ Welcome to the Sibelius.Web wiki!
 
 # FAQ
 
-* **Why don't you have a business logic tier?** The application logic is very simple, if I made a BL tier it will be and tier of empty classes calling a Data Access Layer.
+* **Why don't you have a business logic tier?** The application logic is very simple, if I made a BL tier it will be a tier of empty classes calling a Data Access Layer. That doesn't make sense for me.
 
 * **Why don't you use IoC? Why don't you use more software patterns?** Do we really need to discuss this? -.-
 
