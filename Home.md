@@ -26,8 +26,8 @@ Welcome to the Sibelius.Web wiki!
 
 # FAQ
 
-* **Why don't you have a business logic tier?** The application logic is very simple, if I made a BL tier it will be a tier of empty classes calling a Data Access Layer. That doesn't make sense for me.
+* **Why don't you have a business logic tier?** The application logic is very simple, if I'd made a BL tier it will be a tier of empty classes calling a Data Access Layer. That doesn't make sense for me.
 
-* **Why don't you use IoC? Why don't you use more software patterns?** Do we really need to discuss this? -.-
+* **Why don't you use IoC? Why don't you use more software patterns? Where are all your unit tests?** Do we really need to discuss this? -.-
 
-* **Why your DAL objects were called behaviors?** Because they aren't strictly Data Access Objects, our behaviors are an agnostic component that can handle some BL. As I say before, creating a complete BL tier is totally a waste of time.
+* **Why your DAL objects were called behaviors?** Because they aren't strictly Data Access Objects, our behaviors are an agnostic component that can handle some BL. As I said before, creating a complete BL tier is totally a waste of time.
