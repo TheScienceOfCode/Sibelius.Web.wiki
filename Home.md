@@ -5,11 +5,11 @@ Welcome to the Sibelius.Web wiki!
 ## Upcoming features
 
 * New UI! (Comming soon)
-* Improved magazine navigation.
-* Improved series navigation.
+* Improved magazine navigation (Comming soon)
+* Improved series navigation (Comming soon)
+* Friendly URLs.
 * Assets section for game developers: free curated 3d models, 2d sprites, music, sounds (...)
 * Add a sitemap.xml generator.
-* Friendly URLs.
 * Start some Open source projects with the community!
 
 ## Future changes (2017, maybe?)
